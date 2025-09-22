@@ -75,4 +75,4 @@ Este proyecto es solo para fines educativos.
 
 ## ✨ Autor
 
-Desarrollado por [Tu Nombre] para Oracle Next Education + Alura Latam.
+Desarrollado por Laura Tamayo 💛 para Oracle Next Education + Alura Latam.
